@@ -1,16 +1,68 @@
-## Hi there 👋
+## Hi there 👋 I'm Sweekar DS Bangera
 
-<!--
-**Sweekar2116/Sweekar2116** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Student at St Aloysius (Deemed to be University), Mangalore  
+💻 Aspiring Software Developer | Full-Stack Development Enthusiast  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 🌱 I’m currently learning **Advanced Full Stack Development**
+- 💻 I enjoy building **web applications and backend systems**
+- 🧠 Interested in **Java, Node.js, and Database Development**
+- 🎯 Goal: Become a **skilled Software Engineer**
+
+---
+
+### 🛠️ Tech Stack
+
+**Languages**
+- Java
+- Python
+- C++
+
+**Web Technologies**
+- HTML
+- CSS
+- JavaScript
+- Node.js
+- PHP
+
+**Database**
+- MySQL
+
+**Tools**
+- Git & GitHub
+- VS Code
+- Visual Studio
+- Postman
+
+---
+
+### 📌 Projects
+
+🔹 **Canteen Management System**  
+Java + MySQL based system to manage orders, users, carts, and payments.
+
+🔹 **Job Portal Application**  
+Full-stack job portal built with **Node.js and MySQL** with authentication and dashboards.
+
+🔹 **Billing System – Sai Durga Electricals**  
+Web-based billing and inventory management system using **PHP and MySQL**.
+
+---
+
+### 📜 Certifications
+- Cloud Computing Basics – Coursera
+- Data Structures & Backend with Java – Coursera
+- SQL and Relational Databases 101 – IBM Cognitive Class
+
+---
+
+### 📫 Connect With Me
+
+📧 Email: sweekardsbangera@gmail.com  
+🔗 LinkedIn: https://www.linkedin.com/in/sweekar-ds-bangera-a8b175395  
+
+---
+
+⭐ Always learning, building, and improving.
