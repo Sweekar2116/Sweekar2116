@@ -60,7 +60,7 @@ Web-based billing and inventory management system using **PHP and MySQL**.
 
 ### 📫 Connect With Me
 
-📧 Email: sweekardsbangera@gmail.com  
+📧 Email: sweekar.d.s.bangera2116@gmail.com  
 🔗 LinkedIn: https://www.linkedin.com/in/sweekar-ds-bangera-a8b175395  
 
 ---
